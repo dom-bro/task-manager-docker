@@ -2,7 +2,7 @@ services:
   app:
     image: dombrosite/task-manager:latest
     ports:
-      - "36500:36500"
+      - "36500:8989"
     environment:
       - NODE_ENV=production
       - MONGO_URL=mongodb://mongo:27017
